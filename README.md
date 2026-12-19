@@ -4,7 +4,9 @@ Egyptian Arabic/English code-switching TTS on CPU via ONNX — no PyTorch, no GP
 
 Wraps [tiny-voca-neural-egyptian-code-switching](https://huggingface.co/oddadmix/tiny-voca-neural-egyptian-code-switching) as a lightweight TTS engine that speaks the way Egyptians actually talk:
 
-> "الـ meeting بتاع الـ team هيبقى بكرة على Zoom، فمتنساش تراجع الـ slides"
+
+https://github.com/user-attachments/assets/5c1bf4a7-466b-4bad-a52f-2b85f9a0dd01
+
 
 ## Why
 
