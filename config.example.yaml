@@ -1,0 +1,13 @@
+# Hermes Agent TTS provider config
+# Copy the `tts:` block into ~/.hermes/config.yaml
+# Replace /path/to/repo with the actual path to this repo.
+
+tts:
+  provider: tvn
+  providers:
+    tvn:
+      type: command
+      command: "/path/to/repo/.venv/bin/python /path/to/repo/tvn_synth.py --text-file {input_path} --voice {voice} --output {output_path}"
+      voice: female
+      output_format: wav
+      timeout: 120

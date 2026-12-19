@@ -1,0 +1,15 @@
+# Model & build artifacts (downloaded by setup.sh)
+*.onnx
+espeak-arz/
+espeak-ng-arz.tar.gz
+code/
+phonemizer/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Output
+*.wav
+*.ogg
